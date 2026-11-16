@@ -7,6 +7,13 @@ authors:
     given-names: "Marcelo Omar"
     orcid: "https://orcid.org/0009-0008-8196-6291"
     affiliation: "Hospital de Clínicas 'José de San Martín', Universidad de Buenos Aires (UBA) · Centro de Innovación en Tecnología y Pedagogía (CITEP-UBA)"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24269024
+    description: "Zenodo DOI (Version 2.0.0 — APA 7th ed. Verified)"
+  - type: doi
+    value: 10.5281/zenodo.24269023
+    description: "Zenodo Concept DOI (All versions)"
 repository-code: "https://github.com/lankamar/heutagogic-narration-protocol"
 url: "https://lankamar.github.io/"
 abstract: >-
@@ -39,5 +46,6 @@ preferred-citation:
   title: "Heutagogic Narration Protocol (HNP): Aprendizaje Autodeterminado, Interpretabilidad Agéntica por Diseño y Prevención de Inversión de Roles en Grandes Modelos de Lenguaje (Version 2.0.0)"
   year: 2026
   institution:
-    name: "Universidad de Buenos Aires (UBA) / GitHub"
-  url: "https://github.com/lankamar/heutagogic-narration-protocol"
+    name: "Zenodo / Universidad de Buenos Aires (UBA)"
+  doi: 10.5281/zenodo.24269024
+  url: "https://doi.org/10.5281/zenodo.24269023"

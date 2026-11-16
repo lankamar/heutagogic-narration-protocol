@@ -1,6 +1,8 @@
 # Heutagogic Narration Protocol (HNP v2.0.0)
 ### *Aprendizaje Autodeterminado, Interpretabilidad Agéntica por Diseño y Prevención de Inversión de Roles en Grandes Modelos de Lenguaje*
 
+[![Zenodo DOI (All Versions)](https://zenodo.org/badge/DOI/10.5281/zenodo.24269023.svg)](https://doi.org/10.5281/zenodo.24269023)
+[![Zenodo DOI v2.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24269024.svg)](https://doi.org/10.5281/zenodo.24269024)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--8196--6291-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-8196-6291)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-ERLQOWcAAAAJ-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=ERLQOWcAAAAJ&hl=es)
 [![APA 7th Edition](https://img.shields.io/badge/Standard-APA_7th_Edition-blue.svg)](https://apastyle.apa.org/)
@@ -11,6 +13,8 @@
 - **Identificador Persistente de Investigador (ORCID):** [https://orcid.org/0009-0008-8196-6291](https://orcid.org/0009-0008-8196-6291)
 - **Perfil en Google Académico:** [https://scholar.google.com/citations?user=ERLQOWcAAAAJ&hl=es](https://scholar.google.com/citations?user=ERLQOWcAAAAJ&hl=es)
 - **Sitio Institucional / Portfolio:** [https://lankamar.github.io/](https://lankamar.github.io/)
+- **DOI de Registro Científico en Zenodo (Todas las versiones):** [https://doi.org/10.5281/zenodo.24269023](https://doi.org/10.5281/zenodo.24269023)
+- **DOI Versión 2.0.0 (APA 7.ª ed. Verificada):** [https://doi.org/10.5281/zenodo.24269024](https://doi.org/10.5281/zenodo.24269024)
 - **Paper Completo en PDF (Norma APA 7.ª ed.):** [paper/Kamycki_2026_Heutagogic_Narration_Protocol.pdf](paper/Kamycki_2026_Heutagogic_Narration_Protocol.pdf)
 - **Encuadre Metodológico:** Investigación en Ciencia del Diseño (*Design Science Research Methodology* — DSRM; Peffers et al., 2007).
 
@@ -115,7 +119,7 @@ heutagogic-narration-protocol/
 
 ## 5. Cómo citar este trabajo (Norma APA 7.ª Edición)
 
-> Lancry Kamycki, M. O. (2026). *Heutagogic Narration Protocol (HNP): Aprendizaje autodeterminado, interpretabilidad agéntica por diseño y prevención de inversión de roles en grandes modelos de lenguaje* (Version 2.0.0) [Computer software]. Universidad de Buenos Aires / GitHub. https://github.com/lankamar/heutagogic-narration-protocol
+> Lancry Kamycki, M. O. (2026). *Heutagogic Narration Protocol (HNP): Aprendizaje autodeterminado, interpretabilidad agéntica por diseño y prevención de inversión de roles en grandes modelos de lenguaje* (Version 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.24269023
 
 ---
 
