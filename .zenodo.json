@@ -1,0 +1,58 @@
+{
+  "title": "Heutagogic Narration Protocol (HNP): Aprendizaje Autodeterminado, Interpretabilidad Agéntica por Diseño y Prevención de Inversión de Roles en Grandes Modelos de Lenguaje",
+  "version": "2.0.0",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "publication_date": "2026-11-16",
+  "creators": [
+    {
+      "name": "Lancry Kamycki, Marcelo Omar",
+      "affiliation": "Hospital de Clínicas 'José de San Martín', Universidad de Buenos Aires (UBA) · Centro de Innovación en Tecnología y Pedagogía (CITEP-UBA)",
+      "orcid": "0009-0008-8196-6291"
+    }
+  ],
+  "description": "<p>El <strong>Heutagogic Narration Protocol (HNP v2.0.0)</strong> es un protocolo de mediación cognitiva e interpretabilidad agéntica por diseño desarrollado bajo la Metodología de Investigación en Ciencia del Diseño (DSRM; Peffers et al., 2007). Articula la heutagogía (Hase &amp; Kenyon, 2000; Song et al., 2026), el aprendizaje vicario (Bandura, 1977), el aprendizaje de doble bucle (Argyris &amp; Schön, 1978; Zhang et al., 2025) y la inteligencia artificial explicable centrada en el humano (Maity &amp; Deroy, 2024; Wu et al., 2022; Zhu et al., 2026) mediante cinco bloques narrativos estandarizados en español (Pensamiento, Acción, Delegación, Riesgo Evitado y Punto de Recalibración) y reglas antipatrón contra la Inversión de Roles (<em>Role Inversion</em>).</p>",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "language": "spa",
+  "keywords": [
+    "Heutagogy",
+    "Explainable AI",
+    "Agentic Systems",
+    "Double-Loop Learning",
+    "Role Inversion",
+    "Vicarious Learning",
+    "Design Science Research",
+    "LANKAMAR"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/lankamar/heutagogic-narration-protocol",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://lankamar.github.io/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "10.5281/zenodo.18904436",
+      "relation": "references",
+      "resource_type": "publication-workingpaper"
+    }
+  ],
+  "references": [
+    "Argyris, C., & Schön, D. A. (1978). Organizational learning: A theory of action perspective. Addison-Wesley.",
+    "Bandura, A. (1977). Social learning theory. Prentice-Hall.",
+    "Hase, S., & Kenyon, C. (2000). From andragogy to heutagogy. UltiBASE Articles, 5(3), 1-10.",
+    "Lancry Kamycki, M. O. (2026). Pragmatic alignment of large language models through intensity-weighted feedback markers: An empirical field study (Version 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.18904436",
+    "Maity, S., & Deroy, A. (2024). Human-centric eXplainable AI in education. arXiv. https://doi.org/10.48550/arXiv.2410.19822",
+    "Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. Journal of Management Information Systems, 24(3), 45-77. https://doi.org/10.2753/MIS0742-1222240302",
+    "Song, R., Alias, A., & Jamaludin, K. A. B. (2026). Heutagogy and generative AI: An empirical investigation of self-determined learning on deep learning outcomes. Frontiers in Education, 11, Article 1760298. https://doi.org/10.3389/feduc.2026.1760298",
+    "Wei, T., et al. (2026). A survey of agentic reasoning for large language models: Towards recursively self-improving and collective agents. arXiv. https://doi.org/10.48550/arXiv.2601.12538",
+    "Wu, T., Terry, M., & Cai, C. J. (2022). AI chains: Transparent and controllable human-AI interaction by chaining large language model prompts. In Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems (Article 385, pp. 1-22). https://doi.org/10.1145/3491102.3517582",
+    "Zhang, Z., Liu, Y., Hu, Z., Chen, G., Zhong, S.-H., & Cao, J. (2025). Evolving and executing research plans via double-loop multi-agent collaboration. arXiv. https://doi.org/10.48550/arXiv.2510.06761",
+    "Zhu, J., Gandhi, D., Joshi, H., Mianroodi, A. R., Kocak, S. A., & Ramachandran, D. (2026). Interpreting agentic systems: Beyond model explanations to system-level accountability. arXiv. https://doi.org/10.48550/arXiv.2601.17168"
+  ]
+}

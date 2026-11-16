@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: "Heutagogic Narration Protocol (HNP): Aprendizaje Autodeterminado, Interpretabilidad Agéntica por Diseño y Prevención de Inversión de Roles en Grandes Modelos de Lenguaje"
+message: "Si utilizás este protocolo de narración heutagógica, su fundamentación científica o su skill en tu investigación o docencia, por favor citalo con los siguientes metadatos (Norma APA 7.ª edición)."
+type: software
+authors:
+  - family-names: "Lancry Kamycki"
+    given-names: "Marcelo Omar"
+    orcid: "https://orcid.org/0009-0008-8196-6291"
+    affiliation: "Hospital de Clínicas 'José de San Martín', Universidad de Buenos Aires (UBA) · Centro de Innovación en Tecnología y Pedagogía (CITEP-UBA)"
+repository-code: "https://github.com/lankamar/heutagogic-narration-protocol"
+url: "https://lankamar.github.io/"
+abstract: >-
+  El Heutagogic Narration Protocol (HNP v2.0.0) es un protocolo de mediación cognitiva
+  e interpretabilidad agéntica por diseño desarrollado bajo la Metodología de Investigación
+  en Ciencia del Diseño (DSRM; Peffers et al., 2007). Articula la heutagogía (Hase & Kenyon,
+  2000; Song et al., 2026), el aprendizaje vicario (Bandura, 1977), el aprendizaje de doble
+  bucle (Argyris & Schön, 1978; Zhang et al., 2025) y la inteligencia artificial explicable
+  centrada en el humano (Maity & Deroy, 2024; Wu et al., 2022; Zhu et al., 2026) mediante
+  cinco bloques narrativos estandarizados en español (Pensamiento, Acción, Delegación,
+  Riesgo Evitado y Punto de Recalibración) y reglas antipatrón contra la Inversión de Roles.
+keywords:
+  - "heutagogy"
+  - "explainable AI"
+  - "agentic systems"
+  - "double-loop learning"
+  - "role inversion"
+  - "vicarious learning"
+  - "design science research"
+license: MIT
+version: 2.0.0
+date-released: "2026-11-16"
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "Lancry Kamycki"
+      given-names: "Marcelo Omar"
+      orcid: "https://orcid.org/0009-0008-8196-6291"
+      affiliation: "Hospital de Clínicas 'José de San Martín', Universidad de Buenos Aires (UBA) · CITEP-UBA"
+  title: "Heutagogic Narration Protocol (HNP): Aprendizaje Autodeterminado, Interpretabilidad Agéntica por Diseño y Prevención de Inversión de Roles en Grandes Modelos de Lenguaje (Version 2.0.0)"
+  year: 2026
+  institution:
+    name: "Universidad de Buenos Aires (UBA) / GitHub"
+  url: "https://github.com/lankamar/heutagogic-narration-protocol"
