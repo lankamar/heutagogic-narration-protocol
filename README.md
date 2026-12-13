@@ -6,7 +6,8 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--8196--6291-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-8196-6291)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-ERLQOWcAAAAJ-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=ERLQOWcAAAAJ&hl=es)
 [![APA 7th Edition](https://img.shields.io/badge/Standard-APA_7th_Edition-blue.svg)](https://apastyle.apa.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Skill: MIT](https://img.shields.io/badge/Skill-MIT-yellow.svg)](LICENSE)
+[![Paper y docs: CC BY 4.0](https://img.shields.io/badge/Paper_y_docs-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 - **Autor:** Lic. Marcelo Omar Lancry Kamycki
 - **Filiación Institucional:** Hospital de Clínicas «José de San Martín», Universidad de Buenos Aires (UBA) · Centro de Innovación en Tecnología y Pedagogía (CITEP–UBA)
@@ -117,9 +118,20 @@ heutagogic-narration-protocol/
 
 ---
 
+## Estado y evidencia
+
+- **Qué es:** un protocolo que se instala como *skill* de un agente ([SKILL.md](SKILL.md)). Hace que el agente narre su razonamiento y sus acciones en español y ofrezca un punto de recalibración, para que el usuario aprenda observando sin interrumpir.
+- **De dónde sale:** se construyó en sesiones reales del autor con agentes de IA. [examples/session-example.md](examples/session-example.md) muestra un fragmento de cómo se detectó la inversión de roles y cómo se ajustó el protocolo.
+- **Alcance de la evidencia:** son observaciones de investigador único en su propio uso cotidiano. Todavía no hay una evaluación con otros usuarios ni comparaciones controladas.
+- **Licencias:** la skill y los ejemplos se distribuyen bajo licencia MIT ([LICENSE](LICENSE)). El artículo y la documentación, bajo CC BY 4.0, como en Zenodo.
+
+---
+
 ## 5. Cómo citar este trabajo (Norma APA 7.ª Edición)
 
-> Lancry Kamycki, M. O. (2026). *Heutagogic Narration Protocol (HNP): Aprendizaje autodeterminado, interpretabilidad agéntica por diseño y prevención de inversión de roles en grandes modelos de lenguaje* (Version 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.24269023
+> Lancry Kamycki, M. O. (2026). *Heutagogic Narration Protocol (HNP): Aprendizaje autodeterminado, interpretabilidad agéntica por diseño y prevención de inversión de roles en grandes modelos de lenguaje* (Version 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.24269024
+
+Para citar el trabajo sin fijar una versión, usá el DOI de todas las versiones: https://doi.org/10.5281/zenodo.24269023
 
 ---
 
@@ -128,7 +140,7 @@ heutagogic-narration-protocol/
 - Argyris, C., & Schön, D. A. (1978). *Organizational learning: A theory of action perspective*. Addison-Wesley.
 - Bandura, A. (1977). *Social learning theory*. Prentice-Hall.
 - Hase, S., & Kenyon, C. (2000). From andragogy to heutagogy. *UltiBASE Articles*, *5*(3), 1–10.
-- Lancry Kamycki, M. O. (2026). *Pragmatic alignment of large language models through intensity-weighted feedback markers: An empirical field study* (Version 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.18904436
+- Lancry Kamycki, M. O. (2026). *Pragmatic alignment of large language models through intensity-weighted feedback markers: An empirical field study* (Version 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.24268720
 - Maity, S., & Deroy, A. (2024). Human-centric eXplainable AI in education. *arXiv*. https://doi.org/10.48550/arXiv.2410.19822
 - Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, *24*(3), 45–77. https://doi.org/10.2753/MIS0742-1222240302
 - Song, R., Alias, A., & Jamaludin, K. A. B. (2026). Heutagogy and generative AI: An empirical investigation of self-determined learning on deep learning outcomes. *Frontiers in Education*, *11*, Article 1760298. https://doi.org/10.3389/feduc.2026.1760298
